@@ -1,12 +1,12 @@
 # Optimal-Subsidies-for-Carbon-Capture-A-Stackelberg-Game-Approach
 
-Here we publish all of the code used in our analytical work and numerical cases study. For questions or concerns, please do not hesitate to contact me. 
-Please note that the code provided is "reasearch code" and as such is not as polished as production code may be. For questions about the code, using it, or general feedback please do not hesitate to reach out to the corresponding author (ccolombe@utexas.edu)
+Here we have all of the code used in our analytical work and numerical case study for our paper "Optimal subsidies for carbon capture: A Stackelberg game analysis". You can find the paper online for free at https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5168632.
 
-## Repository Sections:
-* The respository is organized in the following sections:  
-  * Analytical Work:  We have one section in which we have all of our Mathematica/Wolfram code used in the analytical analysis. We have some interactive plots you can play with and see hwo the values of certain paramters effect the optimal subsidy in real time.
-  * Case Study:
-      * Here we have two files. One with Mathematica code in which we did our intial case study work and a python script in which we generate some of our later work.
+For questions about the Mathematica/Python code, the paper, or general feedback please do not hesitate to reach out to the corresponding author (ccolombe@utexas.edu).
+
+## Repository Contents:
+* optimal_subsidy.nb: This is a Mathematica notebook that has many of the analytical results and nice interactive plots. You can change the functions used and play around with it yourself!
+You may need to "enable dynamics" to get the full funcationality of the notebook. We have tried to provide comments to make the contents of the notebook more clear. 
+
+* sensitivity_analysis.ipynb: This is a short python Jupyter Notebook in which we create our tornado diagram.
    
-  
