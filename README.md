@@ -1,4 +1,4 @@
-# Optimal-Subsidies-for-Carbon-Capture-A-Stackelberg-Game-Approach
+# Optimal-Subsidies-for-Carbon-Capture-A-Stackelberg-Game-Analysis
 
 Here we have all of the code used in our analytical work and numerical case study for our paper "Optimal subsidies for carbon capture: A Stackelberg game analysis". You can find the paper online for free at https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5168632.
 
